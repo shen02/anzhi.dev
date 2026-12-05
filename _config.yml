@@ -1,6 +1,6 @@
-title: "Blog Title"
-author: "Blog Author"
-description: "My blog"
+title: "Angela Shen's Programming Portfolio"
+author: "Anzhi"
+description: ""
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
@@ -18,14 +18,15 @@ show_minimal: false             # remove all clutter
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
 navigation:                     # accepts {file, title, url, icon, sidebaricon}
-  - {title: "CV"}
   - {title: "Projects"}
+  - {title: "C.V." }
+  - {title: "Repositories", url: "https://github.com/shen02"}
   - {title: "Theatre"}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
-  - {title: Mail, icon: envelope, url: "mailto:anzhi2@proton.me"}
-  - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
-  -
+ # - {title: Mail, icon: envelope, url: "mailto:anzhi2@proton.me"}
+ # - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
+
 comments:
 #  disqus_shortname: ""         # see https://disqus.com
 #  isso_domain: ""              # see https://isso-comments.de
