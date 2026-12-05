@@ -19,7 +19,7 @@ show_minimal: false             # remove all clutter
 
 navigation:                     # accepts {file, title, url, icon, sidebaricon}
   - {title: "Projects", file: "projects.html"}
-  - {title: "C.V.", file: "pages/cv.html"}
+  - {title: "C.V.", file: "cv.html"}
   - {title: "Repositories", url: "https://github.com/shen02"}
   - {title: "Theatre"}
 
