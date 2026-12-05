@@ -21,7 +21,7 @@ navigation:                     # accepts {file, title, url, icon, sidebaricon}
   - {title: "Projects", file: "projects.html"}
   - {title: "Résume", file: "cv.html"}
   - {title: "Repositories", url: "https://github.com/shen02"}
-  - {title: "Theatre"}
+  - {title: "Theatre", file: "theatre.html"}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
  # - {title: Mail, icon: envelope, url: "mailto:anzhi2@proton.me"}
