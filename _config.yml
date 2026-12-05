@@ -18,8 +18,8 @@ show_minimal: false             # remove all clutter
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
 navigation:                     # accepts {file, title, url, icon, sidebaricon}
-  - {title: "Projects", file: "/pages/projects.html"}
-  - {title: "C.V.", file: "/pages/cv.html"}
+  - {title: "Projects", file: "projects.html"}
+  - {title: "C.V.", file: "pages/cv.html"}
   - {title: "Repositories", url: "https://github.com/shen02"}
   - {title: "Theatre"}
 
