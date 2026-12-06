@@ -3,12 +3,15 @@ title: "Lights Out SAT Solver"
 layout: page
 ---
 
-# Lights Out SAT Solver
 A program designed to solve a Lights Out game using a SAT solver. If unfamiliar with the game, please take a look at Lights Out games on [this site](https://www.geogebra.org/m/JexnDJpt) that provides various configurations of the game. 
 
+The program repository can be found on [GitHub](https://github.com/shen02/Lights-Out-SAT-Solver).
+<div style="text-align:center">
 <img align="center" src="https://raw.githubusercontent.com/shen02/CS2800Project/master/Media/lights_out_play.gif" width="300px" alt="gif">
 
-Playing a 3 x 3 Lights Out board with 2 states.
+*Fig. 1 Playing a 3 x 3 Lights Out board with 2 states.*
+</div>
+<br>
 
 ### Set up
 
@@ -17,6 +20,7 @@ system, please proceed to the [Z3 release page](https://github.com/Z3Prover/z3/r
 
 After extracting the Z3 zip file, **please place all contents in the same folder as the project folder of this program**. Depending on your IDE, you may also need to configure a library path to com.microsoft.z3.jar. If you are using the OS X system and *do not* have System Integrity Protection disabled, you will need to place libz3java.dylib in the folder ~/Library/Java/Extensions in order for Z3 to run properly. 
 
+<br>
 
 ### Running the Solver
 
@@ -46,6 +50,8 @@ Else, if no winning solution is possible with the user-input, the following mess
 The program then exits with the below message:
 
 `"Exited from Lights Out SAT Solver. Goodbye."`
+
+<br>
 
 ### Program Organization
 
