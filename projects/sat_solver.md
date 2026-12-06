@@ -1,3 +1,8 @@
+---
+title: "Lights Out SAT Solver"
+layout: page
+---
+
 # Lights Out SAT Solver
 A program designed to solve a Lights Out game using a SAT solver. If unfamiliar with the game, please take a look at Lights Out games on [this site](https://www.geogebra.org/m/JexnDJpt) that provides various configurations of the game. 
 
