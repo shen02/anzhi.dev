@@ -2,9 +2,103 @@
 title: "Résume"
 layout: default
 ---
-<main>
+
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+            h3{
+                margin-left: 10px;
+            }
+            .toc{
+                margin: auto;
+                display:flex;
+                padding: 10px;
+                background: light-dark(rgb(20, 20, 200, 0.1),rgb(50,50,80, 0.4));
+                border-radius: 15px;
+                width: 80%;
+            }
+
+            .toc ul {
+                display: grid;
+                grid-template-columns: 1fr 1fr; /* Creates two equal columns */
+                list-style: none;
+                width:100%;
+                margin-left: 20px;
+                padding: 5px;
+            }
+
+            .toc li{
+                margin-top:5px;
+                margin-bottom: 5px;
+            }
+
+            /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+            @media screen and (max-width: 300px) {
+                .toc ul {
+                    grid-template-columns: 1fr;
+                }
+            }
+            /*Section IDs*/
+            #education{}
+
+            #skills{}
+
+            #experiences{}
+
+            #exp_pro{}
+
+            #exp_ac{}
+
+            #publications{}
+
+            #awards{}
+
+            #interests{}
+        </style>
+    </head>
+
+    <body>
    <!-- {{ include.title | default: page.title }} -->
     <h1 style="text-align:center; font-weight:320">Résume</h1>
+    <div class="toc">
+        <ul>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Technical Skills</a></li>
+            <li><a href="#experiences">Experiences</a><ul>
+                <li><a href="#exp_pro">Professional</a></li>
+                <li></li>
+                <li><a href="#exp_ac">Academic</a></li>
+            </ul></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#interests">Interests</a></li>
+        </ul>
+    </div>
 
+    <div id="education">
+        <h2>Education</h2>
+    </div>
 
-</main>
+    <div id="experiences">
+        <h2>Experiences</h2>
+        <div id="exp_pro">
+            <h3>Professional</h3>
+        </div>
+        <div id="exp_ac">
+            <h3>Academic</h3>
+        </div>
+    </div>
+
+   <div id = "publications">
+       <h2>Publications</h2>
+   </div>
+   <div id = "awards">
+       <h2>Awards</h2>
+   </div>
+   <div id = "interests">
+       <h2>Interests</h2>
+   </div>
+
+    </body>
+</html>
