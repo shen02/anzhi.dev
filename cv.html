@@ -7,40 +7,32 @@ layout: default
     <head>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <style>
-            h3{
-                margin-left: 10px;
-            }
-            .toc{
+
+            #toc{
                 margin: auto;
-                display:flex;
-                padding: 10px;
+                padding: 20px;
                 background: light-dark(rgb(20, 20, 200, 0.1),rgb(50,50,80, 0.4));
                 border-radius: 15px;
                 width: 100%;
             }
 
-            .toc ul {
-                display: grid;
-                grid-template-columns: 1fr 1fr; /* Creates two equal columns */
+            #toc ul {
+                display: block;
+                margin-block-start: 0;
+                margin-top: 0;
+                padding-inline-start: 20px;
                 list-style: none;
-                width:100%;
-                margin-left: 20px;
-                padding: 5px;
             }
 
-            .toc li{
+            #toc li{
                 margin-top:5px;
                 margin-bottom: 5px;
             }
 
-            .indent{
-                margin-left:10px;
-            }
-
             /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
-            @media screen and (max-width: 300px) {
-                .toc ul {
-                    grid-template-columns: 1fr;
+            @media (min-width: 500px) {
+                .twocolumn {
+                    columns: 2;
                 }
             }
             /*Section IDs*/
@@ -66,19 +58,22 @@ layout: default
     <div class="main">
        <!-- {{ include.title | default: page.title }} -->
         <h1 style="text-align:center; font-weight:320">Résume</h1>
-        <div class="toc">
+    <nav class="twocolumn" id="toc">
             <ul>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#experiences">Experiences</a></li>
-                <li><a href="#skills">Technical Skills</a></li>
-                <li class="indent"><a href="#exp_pro">Professional</a></li>
-                <li><a href="#publications">Publications</a></li>
-                <li class="indent"><a href="#exp_ac">Academic</a></li>
-                <li><a href="#awards">Awards</a></li>
-                <li><a href="#interests">Interests</a></li>
+                <li><a href="#education">1. Education</a></li>
+                <li><a href="#skills">2. Technical Skills</a></li>
+                <li><a href="#experiences">3. Experiences</a><ul>
+                   <li> <a href="#exp_pro">a. Professional</a></li>
+                    <li> <a href="#exp_ac">b. Academic</a></li>
+                </ul>
+                </li>
+                <li><a href="#publications">4. Publications</a></li>
+                <li><a href="#awards">5. Awards</a></li>
+                <li><a href="#interests">6. Interests</a></li>
+                <li>&nbsp;</li>
+                <li>&nbsp;</li>
             </ul>
-        </div>
-
+    </nav>
         <div id="education">
             <h2>Education</h2>
             <br>
