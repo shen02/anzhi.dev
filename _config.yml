@@ -24,8 +24,8 @@ navigation:                     # accepts {file, title, url, icon, sidebaricon}
   - {title: "Theatre", file: "theatre.html"}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
- # - {title: Mail, icon: envelope, url: "mailto:anzhi2@proton.me"}
- # - {title: Github, icon: github, url: "https://github.com/niklasbuschmann/contrast"}
+  - {title: Mail, icon: envelope, url: "mailto:shen.ang@northeastern.edu"}
+  - {title: Github, icon: github, url: "https://github.com/shen02"}
 
 comments:
 #  disqus_shortname: ""         # see https://disqus.com
