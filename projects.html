@@ -3,12 +3,72 @@ title: "Projects"
 layout: default
 ---
 
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        /* Center website */
+        .row {
+            margin: 8px -16px;
+        }
+
+        /* Add padding BETWEEN each column */
+        .row,
+        .row > .column {
+            padding: 8px;
+        }
+
+        /* Create four equal columns that floats next to each other */
+        .column {
+            float: left;
+            width: 25%;
+        }
+
+        /* Clear floats after rows */
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Content */
+        .content {
+            padding: 10px;
+        }
+
+        .content:hover{
+            cursor : pointer;
+            transform: scale(1.05);
+            filter: grayscale(0%);
+            -webkit-filter: grayscale(0%);
+            -moz-filter: grayscale(0%);
+        }
+
+        /* Responsive layout - makes a two column-layout instead of four columns */
+        @media screen and (max-width: 900px) {
+            .column {
+                width: 50%;
+            }
+        }
+
+        /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+        @media screen and (max-width: 600px) {
+            .column {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
 <body>
 
 <!-- MAIN (Center website) -->
 <div class="main">
 
-    <h1>Projects</h1>
+    <h1 style="text-align:center">Projects</h1>
     <!-- Portfolio Gallery Grid -->
     <div class="row">
         <div class="column">
@@ -28,3 +88,4 @@ layout: default
     </div>
 </div>
 </body>
+</html>

@@ -77,34 +77,3 @@ code:not(pre code)
 header time, nav time
   color: gray(100)
 
-.row
-  margin: 8px -16px
-
-.row,
-.row > .column
-  padding: 8px
-
-.column
-    float: left
-    width: 25%
-
-.row:after
-    content: ""
-    display: table
-    clear: both
-
-.content
-    background-color: #fffefe
-    padding: 10px
-
-.content:hover
-    cursor : pointer
-    transform: scale(1.05)
-
-@media screen and (max-width: 900px)
-  .column
-    width: 50%
-
-@media screen and (max-width: 600px)
-  .column
-    width: 100%
