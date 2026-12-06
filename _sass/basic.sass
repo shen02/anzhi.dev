@@ -9,18 +9,19 @@ p
   text-align: justify
 
 a
-  color: inherit
+  color: light(6,100)
   transition: .25s
   box-shadow: 0 2px transparent
   text-decoration-color: transparent
   header &, footer &, nav &
     font-weight: bold
   header &, footer &, nav &:not(:hover)
-    color: $link
+    color: inherit
   article &:hover
     text-decoration-color: inherit
   body > header &:hover, body > footer &:hover
     box-shadow: 0 2px
+    color: $link
 
 hr
   border: 1px solid gray(100)
