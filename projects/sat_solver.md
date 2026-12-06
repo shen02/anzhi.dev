@@ -8,7 +8,7 @@ A program designed to solve a Lights Out game using a SAT solver. If unfamiliar 
 The program repository can be found on [GitHub](https://github.com/shen02/Lights-Out-SAT-Solver).
 <div style="text-align:center">
 <img align="center" src="https://raw.githubusercontent.com/shen02/CS2800Project/master/Media/lights_out_play.gif" width="300px" alt="gif">
-
+<br>
 *Fig. 1 Playing a 3 x 3 Lights Out board with 2 states.*
 </div>
 <br>
