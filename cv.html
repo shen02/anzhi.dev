@@ -16,7 +16,7 @@ layout: default
                 padding: 10px;
                 background: light-dark(rgb(20, 20, 200, 0.1),rgb(50,50,80, 0.4));
                 border-radius: 15px;
-                width: 80%;
+                width: 100%;
             }
 
             .toc ul {
@@ -31,6 +31,10 @@ layout: default
             .toc li{
                 margin-top:5px;
                 margin-bottom: 5px;
+            }
+
+            .indent{
+                margin-left:10px;
             }
 
             /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
@@ -65,13 +69,11 @@ layout: default
         <div class="toc">
             <ul>
                 <li><a href="#education">Education</a></li>
+                <li><a href="#experiences">Experiences</a></li>
                 <li><a href="#skills">Technical Skills</a></li>
-                <li><a href="#experiences">Experiences</a><ul>
-                    <li><a href="#exp_pro">Professional</a></li>
-                    <li></li>
-                    <li><a href="#exp_ac">Academic</a></li>
-                </ul></li>
+                <li class="indent"><a href="#exp_pro">Professional</a></li>
                 <li><a href="#publications">Publications</a></li>
+                <li class="indent"><a href="#exp_ac">Academic</a></li>
                 <li><a href="#awards">Awards</a></li>
                 <li><a href="#interests">Interests</a></li>
             </ul>
@@ -79,6 +81,12 @@ layout: default
 
         <div id="education">
             <h2>Education</h2>
+            <br>
+        </div>
+
+        <div id="skills">
+            <h2>Technical Skills</h2>
+            <br>
         </div>
 
         <div id="experiences">
@@ -89,16 +97,20 @@ layout: default
             <div id="exp_ac">
                 <h3>Academic</h3>
             </div>
+            <br>
         </div>
 
        <div id = "publications">
            <h2>Publications</h2>
+           <br>
        </div>
        <div id = "awards">
            <h2>Awards</h2>
+           <br>
        </div>
        <div id = "interests">
            <h2>Interests</h2>
+           <br>
        </div>
     </div>
     </body>
