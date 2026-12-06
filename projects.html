@@ -17,8 +17,20 @@ layout: default
             background: light-dark(rgb(0, 0, 80, 0.1),rgb(50,50,80, 0.3));
             border-radius: 15px;
             text-align: center;
-            margin-bottom: 15px;
+            margin: 10px 10px 10px 10px;
             display: inline-block;
+            width: 95%;
+        }
+
+        .content img{
+            filter: grayscale(50%) blur(1px);
+            opacity: 0.7;
+            border-radius: inherit;
+        }
+
+        .content img:hover{
+            filter: none;
+            opacity:1;
         }
 
         .content:hover{
@@ -30,6 +42,7 @@ layout: default
         @media (min-width: 500px) {
             .twocolumn {
                 columns: 2;
+                width: 100%;
             }
         }
     </style>
@@ -39,32 +52,32 @@ layout: default
 
 <!-- MAIN (Center website) -->
 <div class="main">
-
     <h1 style="text-align:center; font-weight:320">Projects</h1>
     <br>
     <!-- Portfolio Gallery Grid -->
     <div class="twocolumn">
-            <div class="content">
-                <img src="/media/thumbnails/calendar.png" alt="Harvest Calendar" style="width:100%">
-                <h3>Stardew Valley Harvest Calendar</h3>
-            </div>
+        <div class="content">
+            <img src="/media/thumbnails/calendar.png" alt="Harvest Calendar" style="width:100%">
+            <h3>Stardew Valley Harvest Calendar</h3>
+        </div>
 
-            <a href="/projects/sat_solver">
+        <a href="/projects/sat_solver">
             <div class="content">
                 <img src="/media/thumbnails/lights_out_play.gif" alt="SAT Solver" style="width:100%">
                 <h3>Lights Out SAT-Solver</h3>
             </div>
-            </a>
+        </a>
 
         <div class="content">
             <img src="/media/thumbnails/SSIRA.png" alt="S.S.I.R.A." style="width:100%">
             <h3>SSIRA</h3>
         </div>
-        </div>
-    <!-- END MAIN -->
     </div>
-    <br>
-    <p style="text-align:center; font-weight:320">See more on <a href ="https://github.com/shen02" style="color:light-dark(#46f, #38f)">GitHub</a>!</p>
+    <!-- END MAIN -->
+</div>
+
+<br>
+<p style="text-align:center; font-weight:320">See more on <a href ="https://github.com/shen02" style="color:light-dark(#46f, #38f)">GitHub</a>!</p>
 
 </div>
 </body>
