@@ -2,14 +2,91 @@
 layout: default
 title: "Home"
 ---
+<html>
+<script>
+  window.onload = function  () {
+    var li_ul = document.querySelectorAll(".col_ul li  ul");
+    for (var i = 0; i < li_ul.length; i++) {
+      li_ul[i].style.display = "none"
+    };
 
+    var exp_li = document.querySelectorAll(".col_ul li > span");
+    for (var i = 0; i < exp_li.length; i++) {
+      exp_li[i].style.cursor = "pointer";
+      exp_li[i].onclick = showul;
+    };
+    function showul () {
+      nextul = this.nextElementSibling;
+      if(nextul.style.display == "block")
+        nextul.style.display = "none";
+      else
+        nextul.style.display = "block";
+    }
+  }
+</script>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    /* the open and close animation, for every style below */
+    .acc { width: 100%; interpolate-size: allow-keywords; align-items: center;}
+    .acc details::details-content {
+      block-size: 0;
+      overflow-y: clip;
+      transition: block-size .3s cubic-bezier(.33, 1, .68, 1), content-visibility .3s allow-discrete;
+    }
+    .acc details[open]::details-content { block-size: auto; }
+    .acc summary { list-style: none; cursor: pointer; }
+    .acc summary::-webkit-details-marker { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .acc details::details-content { transition: none; }
+    }
+
+    .acc-cards { display: grid; gap: 8px; }
+    .acc-cards details { border-radius: 14px; background:light-dark(rgb(0, 0, 80, 0.1),rgb(50,50,80, 0.3));}
+    .acc-cards summary { position: relative; min-height: 52px; box-sizing: border-box; padding: 15px 52px 15px 16px; font-weight: 700; }
+    .acc-cards summary::before,
+    .acc-cards summary::after {
+      content: "";
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      width: 14px;
+      height: 2.5px;
+      margin-top: -1.25px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: rotate .3s cubic-bezier(.33, 1, .68, 1);
+    }
+    .acc-cards summary::after { rotate: 90deg; }
+    .acc-cards details[open] summary::after { rotate: 0deg; }
+    .acc-cards summary:focus-visible { outline: 3px solid #E8631A; outline-offset: 2px; border-radius: 14px; }
+    .acc-cards p { margin: 0; padding: 0 16px 16px; color: #3D4755; line-height: 1.55; }
+    @media (prefers-reduced-motion: reduce) {
+      .acc-cards summary::after { transition: none; }
+    }
+
+  </style>
+
+</head>
 <body>
-
+<main>
 
 <h1 style="text-align: center">Woo! Thank you for visiting Angela's Portfolio. </h1>
-<h2 style="text-align: center">Contact me:</h2>
+<h2 style="text-align: center">Contact me: <i class="fab fa-github"></i></h2>
 
-{{title: Mail, icon: envelope, url: "mailto:anzhi2@proton.me"}}
-
-
+  <div class="acc acc-cards">
+    <details>
+      <summary>About this Site</summary>
+      <p>This site is hosted by GitHub Pages. The source code can be found in my GitHub repository.</p>
+    </details>
+    <details>
+      <summary>Accessibility Features</summary>
+      <p>Working very hard on it!</p>
+    </details>
+  </div>
+</main>
 </body>
+
+</html>
