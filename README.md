@@ -7,5 +7,5 @@
     - [x] Check necessity of files in /assets
 - [x] Upload resume page
 - [x] Complete script for projects page
-- [ ] Add images
+- [x] Add images
 - [x] Finish & add project MarkDown files 
