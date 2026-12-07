@@ -11,7 +11,7 @@ layout: page
 <br>
 <br>
 
-Smart Spectacles for Image Recognition of Art (SSIRA) was a co-op effort created in April, 2022 for Northeastern's ECE Capstone project. While a more detailed introduction is underway, a <a href="/media/SSIRA.pdf" style="color:light-dark(#46f, #38f)"> detailed report </a> on the project is available as well as the demo video. 
+Smart Spectacles for Image Recognition of Art (SSIRA) was a co-op effort that began in April, 2022 for Northeastern's ECE Capstone project. While a more detailed introduction is underway, a <a href="/media/SSIRA.pdf" style="color:light-dark(#46f, #38f)"> detailed report </a> on the project is available as well as the demo video. 
 
 This project is also open for review on <a href="https://github.com/shen02/Machine-Learning-Painting-Identification" style="color:light-dark(#46f, #38f)"> GitHub</a>.
 
